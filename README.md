@@ -124,4 +124,6 @@ pip install optuna optuna.artifacts.exceptions optuna.cli optuna.distributions o
 
 ## الرخصة
 
-PSF-2.0. المكتبة دي مكتوبة لـ APL، وAPL نفسها مبنية على Python ومرخّصة بنفس رخصة Python.
+كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
+
+المكتبة بتستدعي optuna، optuna.artifacts.exceptions، optuna.cli، optuna.distributions، optuna.exceptions، optuna.importance، optuna.logging، optuna.progress_bar، optuna.pruners، optuna.search_space.group_decomposed، optuna.search_space.intersection، optuna.storages، optuna.study.study، optuna.terminator.callback، optuna.terminator.erroreval، optuna.terminator.improvement.emmr، optuna.terminator.improvement.evaluator، optuna.terminator.median_erroreval، optuna.terminator.terminator، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
