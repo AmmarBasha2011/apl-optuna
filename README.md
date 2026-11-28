@@ -1,6 +1,6 @@
 # مكتبة optuna للغة APL
 
-كلمات عربية للغة APL تلف optuna, optuna.artifacts.exceptions, optuna.cli, optuna.distributions, optuna.exceptions, optuna.importance, optuna.logging, optuna.progress_bar, optuna.pruners, optuna.search_space.group_decomposed, optuna.search_space.intersection, optuna.storages, optuna.study.study, optuna.terminator.callback, optuna.terminator.erroreval, optuna.terminator.improvement.emmr, optuna.terminator.improvement.evaluator, optuna.terminator.median_erroreval, optuna.terminator.terminator.
+كلمات عربية للغة APL تلف optuna.
 
 ## التثبيت
 
@@ -16,10 +16,10 @@
 
 ## الاستخدام
 
-المكتبة بتلف حزمة Python اسمها optuna، optuna.artifacts.exceptions، optuna.cli، optuna.distributions، optuna.exceptions، optuna.importance، optuna.logging، optuna.progress_bar، optuna.pruners، optuna.search_space.group_decomposed، optuna.search_space.intersection، optuna.storages، optuna.study.study، optuna.terminator.callback، optuna.terminator.erroreval، optuna.terminator.improvement.emmr، optuna.terminator.improvement.evaluator، optuna.terminator.median_erroreval، optuna.terminator.terminator، فلازم تكون متسطبة:
+المكتبة بتلف حزمة Python اسمها optuna، فلازم تكون متسطبة:
 
 ```
-pip install optuna optuna.artifacts.exceptions optuna.cli optuna.distributions optuna.exceptions optuna.importance optuna.logging optuna.progress_bar optuna.pruners optuna.search_space.group_decomposed optuna.search_space.intersection optuna.storages optuna.study.study optuna.terminator.callback optuna.terminator.erroreval optuna.terminator.improvement.emmr optuna.terminator.improvement.evaluator optuna.terminator.median_erroreval optuna.terminator.terminator
+pip install optuna
 ```
 
 ## الكلمات اللي بتضيفها
@@ -126,4 +126,4 @@ pip install optuna optuna.artifacts.exceptions optuna.cli optuna.distributions o
 
 كود الربط والكلمات العربية هنا ملك APL ومترخّص PSF-2.0، زي APL وبايثون.
 
-المكتبة بتستدعي optuna، optuna.artifacts.exceptions، optuna.cli، optuna.distributions، optuna.exceptions، optuna.importance، optuna.logging، optuna.progress_bar، optuna.pruners، optuna.search_space.group_decomposed، optuna.search_space.intersection، optuna.storages، optuna.study.study، optuna.terminator.callback، optuna.terminator.erroreval، optuna.terminator.improvement.emmr، optuna.terminator.improvement.evaluator، optuna.terminator.median_erroreval، optuna.terminator.terminator، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
+المكتبة بتستدعي optuna، والحقوق هناك لأصحابها وبرخصتهم الأصلية. الملف ده مجرد واجهة عربية حواليها.
